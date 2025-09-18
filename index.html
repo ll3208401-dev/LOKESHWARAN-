@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Shop • Digital Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="nav">
+      <h1 class="logo">🍴 My <span class="highlight">Food Shop</span></h1>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="images/shop-logo.jpg" alt="Food Shop" class="profile-pic">
+    <h2>Welcome to <span class="highlight">My Food Shop</span></h2>
+    <p>Serving fresh, tasty, and homemade food that makes every moment special.</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      We are passionate about food and believe in delivering quality meals made with love. 
+      From traditional dishes to modern snacks, our food shop is a perfect blend of taste and care.
+    </p>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="grid">
+      <div class="card">🍕 Pizza</div>
+      <div class="card">🍔 Burgers</div>
+      <div class="card">🥗 Salads</div>
+      <div class="card">🍰 Desserts</div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Our Specialities</h2>
+    <div class="skill"><p>Cooking Quality - 95%</p><div class="bar"><div class="fill" style="--pct:95%"></div></div></div>
+    <div class="skill"><p>Customer Service - 90%</p><div class="bar"><div class="fill" style="--pct:90%"></div></div></div>
+    <div class="skill"><p>Cleanliness - 85%</p><div class="bar"><div class="fill" style="--pct:85%"></div></div></div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return handleSubmit(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="msg" rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Email</button>
+    </form>
+    <p>Or reach us on WhatsApp: 
+      <a id="whats" href="https://wa.me/9003746371" target="_blank" class="highlight">
+        +91 90037 46371
+      </a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> My Food Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
